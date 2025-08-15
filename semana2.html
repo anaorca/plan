@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificación, Didácticas y Evaluación con apoyo de IA - Semana 2: Crea instrumentos y recursos con IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo-aa.png" alt="Logo Analítica Académica" class="logo">
+        <h1>Planificación, Didácticas y Evaluación con apoyo de IA</h1>
+        <h2>Semana 2: Crea instrumentos y recursos con IA</h2>
+    </header>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="semana1.html">Semana 1</a></li>
+            <li><a href="semana2.html">Semana 2</a></li>
+            <li><a href="semana3.html">Semana 3</a></li>
+            <li><a href="portafolio_final.html">Portafolio Final</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="semana2">
+            <h3>Semana 2: Crea instrumentos y recursos con IA</h3>
+            <img src="collage.png" alt="Collage educación primaria" class="week-image-collage">
+            <h4>Meta de la semana: tener la Evidencia auténtica definida, la Rúbrica (4 niveles), la Lista de cotejo y recursos didácticos listos.</h4>
+            <h4>Pasos diarios (30–45 min aprox.):</h4>
+            <ul>
+                <li>Día 1) Define la evidencia auténtica (prompt 2.1).</li>
+                <li>Día 2) Crea la Rúbrica (prompt 2.2).</li>
+                <li>Día 3) Crea la Lista de cotejo (prompt 2.3).</li>
+                <li>Día 4) Genera recursos: guía/hoja de trabajo/presentación/preguntas (prompt 2.4).</li>
+                <li>Día 5) Diseña accesibilidad e inclusión (prompt 2.5) y revisa Checklist 2.6.</li>
+            </ul>
+            <div class="dia">
+                <h5>Día 1: Define la evidencia auténtica</h5>
+                <p>Copia/ pega en una herramienta de inteligencia artificial (Chatgpt, Gemini, Copilot, Claude, etc), reemplazando lo que está entre [corchetes]</p>
+                <p>Usa el prompt 2.1.</p>
+                <div class="prompt">
+                    <p><b>Prompt 2.1:</b> Eres especialista en evaluación auténtica. Para estos RA [pegar RA], propone 2 opciones de evidencia final que demuestren el logro. Describe el producto, el contexto real/simulado, los criterios de calidad y ejemplos de desempeño.</p>
+                    <button class="copy-btn">Copiar Prompt</button>
+                    <div class="response-area">
+                        <textarea id="semana2-dia1-prompt1-response" class="response-text" placeholder="Escribe tu respuesta aquí. Puedes pegar tablas como texto (ej. CSV, tabulaciones)."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="dia">
+                <h5>Día 2: Crea la Rúbrica</h5>
+                <p>Copia/ pega en una herramienta de inteligencia artificial (Chatgpt, Gemini, Copilot, Claude, etc), reemplazando lo que está entre [corchetes]</p>
+                <p>Usa el prompt 2.2.</p>
+                <div class="prompt">
+                    <p><b>Prompt 2.2:</b> Genera una rúbrica de 4 niveles para la evidencia: [describir evidencia], alineada a los RA [pegar RA]. Crea una tabla con columnas: Criterio | Nivel 4 (sobresaliente) | Nivel 3 (logro) | Nivel 2 (básico) | Nivel 1 (incipiente). Usa descriptores claros, observables y sin ambigüedades.</p>
+                    <button class="copy-btn">Copiar Prompt</button>
+                    <div class="response-area">
+                        <textarea id="semana2-dia2-prompt1-response" class="response-text" placeholder="Escribe tu respuesta aquí. Puedes pegar tablas como texto (ej. CSV, tabulaciones)."></textarea>
+                    </div>
+                </div>
+                <div class="plantillas">
+                    <h5>D) Rúbrica analítica (4 niveles)</h5>
+                    <p>Complete esta tabla.</p>
+                    <table border="1" id="rubrica-table">
+                        <thead>
+                            <tr>
+                                <th>Criterio</th>
+                                <th>Nivel 4 (sobresaliente)</th>
+                                <th>Nivel 3 (logro)</th>
+                                <th>Nivel 2 (básico)</th>
+                                <th>Nivel 1 (incipiente)</th>
+                                <th>Eliminar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Comprensión del concepto</td>
+                                <td><textarea id="semana2-rubrica-comprension-n4"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comprension-n3"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comprension-n2"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comprension-n1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Aplicación en contexto</td>
+                                <td><textarea id="semana2-rubrica-aplicacion-n4"></textarea></td>
+                                <td><textarea id="semana2-rubrica-aplicacion-n3"></textarea></td>
+                                <td><textarea id="semana2-rubrica-aplicacion-n2"></textarea></td>
+                                <td><textarea id="semana2-rubrica-aplicacion-n1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Comunicación/organización</td>
+                                <td><textarea id="semana2-rubrica-comunicacion-n4"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comunicacion-n3"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comunicacion-n2"></textarea></td>
+                                <td><textarea id="semana2-rubrica-comunicacion-n1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Proceso/colaboración</td>
+                                <td><textarea id="semana2-rubrica-proceso-n4"></textarea></td>
+                                <td><textarea id="semana2-rubrica-proceso-n3"></textarea></td>
+                                <td><textarea id="semana2-rubrica-proceso-n2"></textarea></td>
+                                <td><textarea id="semana2-rubrica-proceso-n1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td>Uso ético y responsable de IA</td>
+                                <td><textarea id="semana2-rubrica-etica-n4"></textarea></td>
+                                <td><textarea id="semana2-rubrica-etica-n3"></textarea></td>
+                                <td><textarea id="semana2-rubrica-etica-n2"></textarea></td>
+                                <td><textarea id="semana2-rubrica-etica-n1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                                        <button id="add-rubrica-row-btn">Añadir Fila</button>
+                    <button onclick="saveTable('rubrica-table', 'rubrica_analitica.csv')">Guardar</button>
+                    <button onclick="printTable('rubrica-table')">Imprimir</button>
+                </div>
+            </div>
+            <div class="dia">
+                <h5>Día 3: Crea la Lista de cotejo</h5>
+                <p>Copia/ pega en una herramienta de inteligencia artificial (Chatgpt, Gemini, Copilot, Claude, etc), reemplazando lo que está entre [corchetes]</p>
+                <p>Usa el prompt 2.3.</p>
+                <div class="prompt">
+                    <p><b>Prompt 2.3:</b> Crea una lista de cotejo breve para observar el proceso durante la actividad. Tabla con columnas: Ítem observable | Sí/No | Evidencia o notas. Incluye entre 8 y 12 ítems relacionados con el proceso y la participación.</p>
+                    <button class="copy-btn">Copiar Prompt</button>
+                    <div class="response-area">
+                        <textarea id="semana2-dia3-prompt1-response" class="response-text" placeholder="Escribe tu respuesta aquí. Puedes pegar tablas como texto (ej. CSV, tabulaciones)."></textarea>
+                    </div>
+                </div>
+                <div class="plantillas">
+                    <h5>E) Lista de cotejo (proceso)</h5>
+                    <p>Complete esta tabla.</p>
+                    <table border="1" id="cotejo-table">
+                        <thead>
+                            <tr>
+                                <th>Ítem observable</th>
+                                <th>Sí/No</th>
+                                <th>Evidencia/Notas</th>
+                                <th>Eliminar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><textarea id="semana2-cotejo-item1"></textarea></td>
+                                <td><input type="checkbox" id="semana2-cotejo-check1"></td>
+                                <td><textarea id="semana2-cotejo-notas1"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td><textarea id="semana2-cotejo-item2"></textarea></td>
+                                <td><input type="checkbox" id="semana2-cotejo-check2"></td>
+                                <td><textarea id="semana2-cotejo-notas2"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td><textarea id="semana2-cotejo-item3"></textarea></td>
+                                <td><input type="checkbox" id="semana2-cotejo-check3"></td>
+                                <td><textarea id="semana2-cotejo-notas3"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td><textarea id="semana2-cotejo-item4"></textarea></td>
+                                <td><input type="checkbox" id="semana2-cotejo-check4"></td>
+                                <td><textarea id="semana2-cotejo-notas4"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                            <tr>
+                                <td><textarea id="semana2-cotejo-item5"></textarea></td>
+                                <td><input type="checkbox" id="semana2-cotejo-check5"></td>
+                                <td><textarea id="semana2-cotejo-notas5"></textarea></td>
+                                <td><button class="delete-row-btn" onclick="deleteRow(this)">Eliminar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                                        <button id="add-cotejo-row-btn">Añadir Fila</button>
+                    <button onclick="saveTable('cotejo-table', 'lista_cotejo.csv')">Guardar</button>
+                    <button onclick="printTable('cotejo-table')">Imprimir</button>
+                </div>
+            </div>
+            <div class="dia">
+                <h5>Día 4: Genera recursos</h5>
+                <p>Copia/ pega en una herramienta de inteligencia artificial (Chatgpt, Gemini, Copilot, Claude, etc), reemplazando lo que está entre [corchetes]</p>
+                <p>Usa el prompt 2.4.</p>
+                <div class="prompt">
+                    <p><b>Prompt 2.4:</b> Actúa como creador de materiales. Con esta secuencia [pegar Secuencia Sesión 1], genera: a) una hoja de trabajo editable, b) 8 preguntas formativas variadas (recuerdo, comprensión, aplicación, transferencia) con pauta de retro, c) un guion de diapositivas con 6-8 láminas (título, objetivo, actividad, ejemplos, cierre).</p>
+                    <button class="copy-btn">Copiar Prompt</button>
+                    <div class="response-area">
+                        <textarea id="semana2-dia4-prompt1-response" class="response-text" placeholder="Escribe tu respuesta aquí. Puedes pegar tablas como texto (ej. CSV, tabulaciones)."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="dia">
+                <h5>Día 5: Diseña accesibilidad e inclusión</h5>
+                <p>Copia/ pega en una herramienta de inteligencia artificial (Chatgpt, Gemini, Copilot, Claude, etc), reemplazando lo que está entre [corchetes]</p>
+                <p>Usa el prompt 2.5 y revisa Checklist 2.6.</p>
+                <div class="prompt">
+                    <p><b>Prompt 2.5:</b> Propón ajustes razonables y recursos accesibles para estudiantes con [describir necesidades], aplicados a esta actividad [describir actividad]. Incluye tiempos, formatos alternativos, apoyos y cómo evaluar justo.</p>
+                    <button class="copy-btn">Copiar Prompt</button>
+                    <div class="response-area">
+                        <textarea id="semana2-dia5-prompt1-response" class="response-text" placeholder="Escribe tu respuesta aquí. Puedes pegar tablas como texto (ej. CSV, tabulaciones)."></textarea>
+                    </div>
+                </div>
+                <div class="checklist">
+                    <label><input type="checkbox"> La evidencia final es auténtica y se entiende qué demuestra.</label><br>
+                    <label><input type="checkbox"> Tengo una rúbrica clara (4 niveles) y lista de cotejo.</label><br>
+                    <label><input type="checkbox"> Cuento con al menos un recurso didáctico creado con IA.</label><br>
+                    <label><input type="checkbox"> Planifiqué ajustes de accesibilidad e inclusión.</label>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Analítica Académcia SAS 2025</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificación, Didácticas y Evaluación con apoyo de IA - Portafolio final</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <img src="logo-aa.png" alt="Logo Analítica Académica" class="logo">
+        <h1>Planificación, Didácticas y Evaluación con apoyo de IA</h1>
+        <h2>Portafolio final</h2>
+    </header>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="semana1.html">Semana 1</a></li>
+            <li><a href="semana2.html">Semana 2</a></li>
+            <li><a href="semana3.html">Semana 3</a></li>
+            <li><a href="portafolio_final.html">Portafolio Final</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="portafolio-final">
+            <h3>Portafolio Final</h3>
+            <img src="portafolio.png" alt="Imagen de Portafolio Final" class="main-image">
+            <div class="form-group">
+                <label for="institucion">Nombre de la Institución:</label>
+                <input type="text" id="institucion" name="institucion">
+            </div>
+            <div class="form-group">
+                <label for="docente">Docente quien elabora:</label>
+                <input type="text" id="docente" name="docente">
+            </div>
+            <div class="form-group">
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha">
+            </div>
+            <p>Haz clic en el botón para generar tu portafolio en PDF con todas tus respuestas.</p>
+            <button id="export-pdf-btn" class="export-btn">Exportar Portafolio a PDF</button>
+            <div id="portfolio-content-display">
+                <!-- Content will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Analítica Académcia SAS 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
